@@ -204,6 +204,11 @@ File: `reader_create_charts.py`
 
 - Draw charts for SLEEP STAGE, POAS, FOCUS, SIGNAL QUALITY data from csv or json file
 
+File: `streaming_raw_data.py`
+
+- Get raw data in real time from Firmware
+- Data format is the same as the data in `reader_raw_data.py`
+
 ## 📚 License & Support
 
 For licensing and support inquiries, please contact **Earable’s sales department**.
